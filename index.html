@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Updated</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="overflow-x-hidden">
+
+    <!-- Background Image Container -->
+    <div class="w-full mt-6 bg-[url('./Images/Header.png')] bg-cover bg-center overflow-hidden">
+
+        <!-- Fixed Navbar -->
+        <header id="navbar"
+            class="fixed top-0 left-0 w-full z-50 flex items-center justify-center px-6 sm:px-10 md:px-16 lg:px-32 transition-all duration-300">
+
+            <!-- Shapes -->
+            <div
+                class="absolute left-[-60px] top-3 w-[80px] h-[80px] border-2 border-[#25A4AD] rotate-[-110deg]  md:block">
+            </div>
+            <div
+                class="absolute right-[-20px] top-[-10px] w-[40px] h-[40px] bg-[#FFC229] rounded-full animate-pulse  md:block">
+            </div>
+
+            <nav class="w-full max-w-[1200px] flex items-center justify-between relative py-4">
+
+                <!-- Logo + Links -->
+                <div class="flex items-center gap-6 sm:gap-10">
+                    <div class="text-[#25A4AD] font-extrabold text-2xl">Payme</div>
+
+                    <ul id="nav-links" class="hidden md:flex gap-8 items-center">
+                        <li><a href="#home" class="text-black text-lg hover:text-[#25A4AD]">Home</a></li>
+                        <li><a href="#about" class="text-black text-lg hover:text-[#25A4AD]">About</a></li>
+                        <li><a href="#testimonials" class="text-black text-lg hover:text-[#25A4AD]">Testimonials</a>
+                        </li>
+                        <li><a href="#contact" class="text-black text-lg hover:text-[#25A4AD]">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Buttons -->
+                <div class="hidden md:flex items-center gap-4">
+                    <button class="text-[18px] hover:text-[#25A4AD]">Sign in</button>
+                    <button
+                        class="border border-[#25A4AD] text-[#25A4AD] text-[18px] px-5 py-2 hover:bg-[#e8f8f8] transition-all">
+                        Sign up
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Icon -->
+                <div id="menu-btn" class="md:hidden text-3xl cursor-pointer transition-all">
+                    ☰
+                </div>
+            </nav>
+        </header>
+
+        <!-- Spacer for fixed navbar -->
+        <div class="h-[90px]"></div>
+
+        <!-- Mobile Menu -->
+        <ul id="mobileMenu"
+            class="fixed top-[90px] left-0 w-full bg-white/90 backdrop-blur-lg shadow-md py-6 flex-col items-center gap-5 transition-menu menu-closed md:hidden z-40">
+
+            <li><a href="#home" class="text-black text-lg hover:text-[#25A4AD]">Home</a></li>
+            <li><a href="#about" class="text-black text-lg hover:text-[#25A4AD]">About</a></li>
+            <li><a href="#testimonials" class="text-black text-lg hover:text-[#25A4AD]">Testimonials</a></li>
+            <li><a href="#contact" class="text-black text-lg hover:text-[#25A4AD]">Contact</a></li>
+
+            <button class="text-[18px] hover:text-[#25A4AD]">Sign in</button>
+            <button class="border border-[#25A4AD] text-[#25A4AD] text-[18px] px-6 py-2  hover:bg-[#e8f8f8]">
+                Sign up
+            </button>
+        </ul>
+
+        <!-- Hero Section -->
+        <div class="w-full min-h-screen flex flex-col md:flex-row items-center px-6 sm:px-10 md:px-20 lg:px-32">
+
+            <!-- LEFT TEXT -->
+            <div class="left-text mb-12 w-full md:w-1/2 fade-up">
+                <h2 class="text-6xl sm:text-7xl md:text-8xl lg:text-8xl font-light leading-tight">
+                    Providing <br />Best
+                </h2>
+
+
+                <h1 class="text-6xl sm:text-7xl font-bold text-[#25A4AD]">WEB Services</h1>
+
+                <p class="mt-4 text-lg md:text-xl leading-relaxed">
+                    Letter of on become he tended active enable to. Vicinity relation sensible sociable surprise
+                    screened no up as.
+                </p>
+
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <button class="px-10 sm:px-12 py-3 bg-[#25A4AD] text-white  hover:scale-105 transition">
+                        Get Started
+                    </button>
+                    <button class="px-10 sm:px-12 py-3 border border-black  hover:bg-black hover:text-white transition">
+                        Explore
+                    </button>
+                </div>
+            </div>
+
+            <!-- RIGHT IMAGE (Group1381 Background + Preview) -->
+            <div class="right-images w-full md:w-1/2 flex justify-center items-center relative fade-up">
+
+                <div class="relative right-12 w-full h-[80vh] md:h-[85vh] 
+        bg-[url('./Images/Group1381.png')] 
+        bg-no-repeat bg-contain bg-right 
+        scale-[1.15] md:scale-[1.25]">
+
+                    <!-- Preview Image -->
+                    <img src="./Images/preview.png" class="absolute top-0 right-[-70px] w-[90%] md:w-[90%]">
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Brands Section -->
+    <div class="w-full  py-10 flex flex-wrap justify-center gap-10 bg-[#F8F8F8]">
+        <img src="./Images/one.png" class="w-[140px] sm:w-[160px]">
+        <img src="./Images/two.png" class="w-[140px] sm:w-[160px]">
+        <img src="./Images/three.png" class="w-[140px] sm:w-[160px]">
+        <img src="./Images/four.png" class="w-[140px] sm:w-[160px]">
+        <img src="./Images/one.png" class="w-[140px] sm:w-[160px]">
+    </div>
+
+    <!-- Cards -->
+    <div class="mt-[40px]">
+
+        <!-- Title Section -->
+        <div class="text-center flex items-center flex-col px-4">
+            <h1 class="max-w-[90%] sm:max-w-[80%] md:max-w-[70%] lg:max-w-[60%]
+               text-4xl sm:text-6xl md:text-6xl lg:text-7xl
+               font-light leading-tight">
+                Best <span class="font-bold text-[#25A4AD]">Services</span>
+            </h1>
+
+            <p class="max-w-[90%] sm:max-w-[70%] md:max-w-[50%] lg:max-w-[40%] mt-7 text-base sm:text-lg">
+                Letter of on become he tended active enable to. Vicinity relation sensible sociable surprise screened no
+                up as.
+            </p>
+        </div>
+
+
+        <!-- CARDS GRID -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-[70%] mx-auto mt-10">
+
+            <!-- BOX 1 -->
+            <div class="relative w-full h-[350px] rounded-[50%_0_0_0] overflow-hidden">
+                <img src="./Images/coding.jpg" class="w-full h-full object-cover" alt="">
+                <div class="absolute inset-0 bg-black/40"></div>
+
+                <!-- CENTER TEXT -->
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                    <h2 class="text-3xl font-bold">Web Developer</h2>
+                    <div class="flex mt-2 text-yellow-400 text-2xl">★★★★★</div>
+                </div>
+            </div>
+
+            <!-- BOX 2 (RIGHT SIDE → MOVE DOWN) -->
+            <div class="relative w-full h-[350px] rounded-[0_50%_0_0] overflow-hidden mt-20">
+                <img src="./Images/design.jpg" class="w-full h-full object-cover" alt="">
+                <div class="absolute inset-0 bg-black/40"></div>
+
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                    <h2 class="text-3xl font-bold">Web Design</h2>
+                    <div class="flex mt-2 text-yellow-400 text-2xl">★★★★★</div>
+                </div>
+            </div>
+
+            <!-- BOX 3 -->
+            <div class="relative w-full h-[350px] rounded-[0_0_0_50%] overflow-hidden mt-[-40px]">
+                <img src="./Images/database.jpg" class="w-full h-full object-cover" alt="">
+                <div class="absolute inset-0 bg-black/40"></div>
+
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                    <h2 class="text-3xl font-bold">Database</h2>
+                    <div class="flex mt-2 text-yellow-400 text-2xl">★★★★★</div>
+                </div>
+            </div>
+
+            <!-- BOX 4 (RIGHT SIDE → MOVE DOWN) -->
+            <div class="relative w-full h-[350px] rounded-[0_0_50%_0] overflow-hidden mt-10">
+                <img src="./Images/sec.jpg" class="w-full h-full object-cover" alt="">
+                <div class="absolute inset-0 bg-black/40"></div>
+
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+                    <h2 class="text-3xl font-bold">Security</h2>
+                    <div class="flex mt-2 text-yellow-400 text-2xl">★★★★★</div>
+                </div>
+            </div>
+            <!-- Shapes -->
+            <div
+                class=" absolute left-[-50px] -z-10 w-[450px] h-[450px] border-2 border-[#25A4AD] rotate-[-110deg]  md:block">
+            </div>
+        </div>
+
+        <div class="flex items-center mt-10 justify-center">
+            <button class="px-10 sm:px-12 py-3 border border-[#25A4AD] text-[#25A4AD]  hover:scale-105 transition">
+                Explore All
+            </button>
+
+        </div>
+    </div>
+    <!-- Card -->
+    <div class="w-full min-h-screen bg-[#F8F8F8] mt-[50px] mb-12 py-14">
+
+        <!-- Title Section -->
+        <div class="text-center flex items-center flex-col px-4">
+            <h1 class="max-w-[90%] sm:max-w-[80%] md:max-w-[70%] lg:max-w-[50%]
+               text-4xl sm:text-6xl md:text-6xl lg:text-7xl
+               font-light leading-tight animate-fadeIn">
+                Our <span class="font-bold text-[#25A4AD]">Features</span>
+            </h1>
+
+            <p
+                class="max-w-[90%] sm:max-w-[70%] md:max-w-[50%] lg:max-w-[50%] mt-7 text-base sm:text-lg animate-fadeIn delay-200">
+                Letter of on become he tended active enable to. Vicinity relation sensible sociable surprise screened no
+                up
+                as.
+            </p>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 px-20 py-10 mt-10">
+
+            <!-- CARD 1 -->
+            <div
+                class="w-full bg-white flex flex-col gap-6 p-6 shadow-lg  text-center animate-fadeUp hover:-translate-y-3 transition-all duration-300">
+                <h3 class="text-[#25A4AD] text-[22px]">Work Load</h3>
+                <p class="text-justify">
+                    Outward clothes promise at gravity do excited. Sufficient particular impossible by reasonable oh
+                    expression is. Yet preference connection unpleasant yet melancholy but end appearance.
+                </p>
+                <a href="#" class="text-[#25A4AD] underline">Learn More</a>
+            </div>
+
+            <!-- CARD 2 -->
+            <div
+                class="w-full bg-white flex flex-col gap-6 p-6 shadow-lg  text-center animate-fadeUp delay-200 hover:-translate-y-3 transition-all duration-300">
+                <h3 class="text-[#25A4AD] text-[22px]">Time Tracking</h3>
+                <p class="text-justify">
+                    Outward clothes promise at gravity do excited. Sufficient particular impossible by reasonable oh
+                    expression is. Yet preference connection unpleasant yet melancholy but end appearance.
+                </p>
+                <a href="#" class="text-[#25A4AD] underline">Learn More</a>
+            </div>
+
+            <!-- CARD 3 -->
+            <div
+                class="w-full bg-white flex flex-col gap-6 p-6 shadow-lg  text-center animate-fadeUp delay-300 hover:-translate-y-3 transition-all duration-300">
+                <h3 class="text-[#25A4AD] text-[22px]">Collaborations</h3>
+                <p class="text-justify">
+                    Outward clothes promise at gravity do excited. Sufficient particular impossible by reasonable oh
+                    expression is. Yet preference connection unpleasant yet melancholy but end appearance.
+                </p>
+                <a href="#" class="text-[#25A4AD] underline">Learn More</a>
+            </div>
+
+        </div>
+    </div>
+    <!-- clients say section  -->
+    <!-- Title Section -->
+    <div class="text-center flex items-center flex-col px-4">
+        <h1 class="max-w-[90%] sm:max-w-[80%] md:max-w-[70%] lg:max-w-[50%]
+               text-4xl sm:text-6xl md:text-6xl lg:text-6xl
+               font-light leading-tight animate-fadeIn">
+            What <span class="font-bold text-[#25A4AD]">Clients</span> Say
+        </h1>
+
+        <p
+            class="max-w-[90%] sm:max-w-[70%] md:max-w-[50%] lg:max-w-[50%] mt-7 text-base sm:text-lg animate-fadeIn delay-200">
+            Letter of on become he tended active enable to. Vicinity relation sensible sociable surprise screened no
+            up
+            as.
+        </p>
+    </div>
+    <div class="flex flex-col lg:flex-row items-center justify-center mt-10 px-4">
+
+        <!-- IMAGE BOX -->
+        <div class="w-[250px] sm:w-[300px] md:w-[350px] lg:w-[400px]
+               h-[250px] sm:h-[300px] md:h-[350px] lg:h-[400px]
+               bg-[#F8F8F8] rounded-[40%_0_0_0] overflow-hidden animate-slideLeft">
+
+            <img src="./Images/apni.jpg" alt="profile" class="w-full h-full object-cover rounded-[40%_0_0_0]">
+        </div>
+
+        <!-- TEXT BOX -->
+        <div class="w-[400px] h-[400px] sm:w-[500px] md:w-[600px] lg:w-[600px]
+               bg-[#F8F8F8] px-8 py-10 flex flex-col gap-5 justify-center
+               rounded-[0_0_50%_0] animate-slideRight">
+
+            <h4 class="font-bold text-2xl sm:text-3xl">Best Developers</h4>
+
+            <p class="text-base sm:text-lg text-justify">
+                Outward clothes promise at gravity do excited. Sufficient particular impossible by reasonable
+                oh expression is. Yet preference connection unpleasant yet melancholy but end appearance. And
+                excellence partiality estimating terminated day everything.
+            </p>
+
+            <div class="flex text-yellow-400 text-2xl">★★★★★</div>
+
+            <p class="text-gray-700 font-semibold">
+                Robert Johnson <br />
+                <span class="text-sm text-gray-500">Director at Behance</span>
+            </p>
+
+        </div>
+
+        <div
+            class=" absolute right-[-60px] -z-10 w-[450px] h-[450px] border-2 border-[#25A4AD] rotate-[-110deg]  md:block">
+        </div>
+    </div>
+    <div class="flex justify-center mt-10 gap-10 ">
+        <img src="./Images/Group 1387.png" alt="">
+        <img src="./Images/Group 7.png" alt="">
+    </div>
+    <!-- Pricing Plan -->
+    <!--  Section -->
+    <div class="text-center flex items-center flex-col px-4 mt-10">
+        <h1 class="max-w-[90%] sm:max-w-[80%] md:max-w-[70%] lg:max-w-[50%]
+           text-4xl sm:text-6xl md:text-6xl lg:text-6xl
+           font-light leading-tight animate-fadeIn">
+            Our <span class="font-bold text-[#25A4AD]">Pricing Plan</span>
+        </h1>
+    </div>
+
+    <div class="relative flex flex-col md:flex-row justify-center items-center gap-10 w-full h-full mt-10 px-4">
+
+        <!-- Background rotated div -->
+        <div class="absolute -z-10 left-0 sm:left-10 lg:left-[-50px]
+               w-[200px] sm:w-[250px] md:w-[300px]
+               h-[300px] sm:h-[380px] md:h-[450px]
+               bg-[#F3F3F3] rotate-[-120deg]">
+        </div>
+
+        <!-- Card 1 -->
+        <div class="w-[90%] sm:w-[300px] h-[350px] shadow-lg flex flex-col gap-5 justify-center items-center bg-white ">
+            <h3 class="text-3xl">For Starter</h3>
+            <h1 class="text-6xl">$99</h1>
+            <ol class="text-center">
+                <li>Feedback Categorization</li>
+                <li>Features prioritization</li>
+                <li>Real-time collaboration</li>
+                <li>Feedback loop notifications</li>
+                <li>Essential dev tools integrations</li>
+            </ol>
+            <button
+                class="border border-[#25A4AD] text-[#25A4AD] text-[18px] px-11 py-2 hover:bg-[#e8f8f8] transition-all">
+                Sign up
+            </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+            class="w-[90%] sm:w-[300px] h-[350px] shadow-lg flex flex-col gap-5 justify-center items-center bg-white text-[#25A4AD]">
+            <h3 class="text-3xl">For Starter</h3>
+            <h1 class="text-6xl">$59</h1>
+            <ol class="text-center text-black">
+                <li>Feedback Categorization</li>
+                <li>Features prioritization</li>
+                <li>Real-time collaboration</li>
+                <li>Feedback loop notifications</li>
+                <li>Essential dev tools integrations</li>
+            </ol>
+            <button
+                class="border border-[#25A4AD] text-white bg-[#25A4AD] px-11 py-2 hover:bg-[#e8f8f8] hover:text-[#25A4AD] transition-all">
+                Sign up
+            </button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="w-[90%] sm:w-[300px] h-[350px] shadow-lg flex flex-col gap-5 justify-center items-center bg-white">
+            <h3 class="text-3xl">For Starter</h3>
+            <h1 class="text-6xl">Custom</h1>
+            <ol class="text-center">
+                <li>Feedback Categorization</li>
+                <li>Features prioritization</li>
+                <li>Real-time collaboration</li>
+                <li>Feedback loop notifications</li>
+                <li>Essential dev tools integrations</li>
+            </ol>
+            <button
+                class="border border-[#25A4AD] text-[#25A4AD] text-[18px] px-11 py-2 hover:bg-[#e8f8f8] transition-all">
+                Sign up
+            </button>
+        </div>
+    </div>
+    <!--  -->
+
+    <!--  Section -->
+    <div class="text-center flex items-center flex-col px-4 mt-20">
+        <h1 class="max-w-[90%] sm:max-w-[80%] md:max-w-[70%] lg:max-w-[50%]
+           text-4xl sm:text-6xl md:text-6xl lg:text-6xl
+           font-light leading-tight animate-fadeIn">
+            <span class="font-bold text-[#25A4AD]"> FAQs </span>
+        </h1>
+    </div>
+
+    <div class="max-w-4xl mx-auto mt-10 px-4">
+        <!-- Accordion Container -->
+        <div class="flex flex-col gap-4">
+
+            <!-- Accordion Item 1 -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden">
+                <button
+                    class="w-full text-left px-6 py-4 bg-[#F8F8F8] hover:bg-[#e8f8f8] flex justify-between items-center focus:outline-none accordion-btn">
+                    <span class="font-semibold text-lg">she met humoured sir breeding her. Six curiosity day assurance
+                        bed necessary.</span>
+                    <span class="text-3xl">+</span>
+                </button>
+                <div class="px-6 py-4 hidden accordion-content text-gray-700">
+                    This is the paragraph for Heading One. It will show up when you click on the heading.
+                </div>
+            </div>
+
+            <!-- Accordion Item 2 -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden">
+                <button
+                    class="w-full text-left px-6 py-4 bg-[#F8F8F8] hover:bg-[#e8f8f8] flex justify-between items-center focus:outline-none accordion-btn">
+                    <span class="font-semibold text-lg">And excellence partiality estimating terminated day
+                        everything?</span>
+                    <span class="text-3xl">+</span>
+                </button>
+                <div class="px-6 py-4 hidden accordion-content text-gray-700">
+                    This is the paragraph for Heading Two. Content appears on click.
+                </div>
+            </div>
+
+            <!-- Accordion Item 3 -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden">
+                <button
+                    class="w-full text-left px-6 py-4 bg-[#F8F8F8] hover:bg-[#e8f8f8] flex justify-between items-center focus:outline-none accordion-btn">
+                    <span class="font-semibold text-lg">Latter person am secure of estate genius at?</span>
+                    <span class="text-3xl">+</span>
+                </button>
+                <div class="px-6 py-4 hidden accordion-content text-gray-700">
+                    This is the paragraph for Heading Three. Show/hide works on click.
+                </div>
+            </div>
+
+            <!-- Accordion Item 4 -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden">
+                <button
+                    class="w-full text-left px-6 py-4 bg-[#F8F8F8] hover:bg-[#e8f8f8] flex justify-between items-center focus:outline-none accordion-btn">
+                    <span class="font-semibold text-lg">Whatever landlord yourself at by pleasure of children be?</span>
+                    <span class="text-3xl">+</span>
+                </button>
+                <div class="px-6 py-4 hidden accordion-content text-gray-700">
+                    This is the paragraph for Heading Four. Toggle it with a click.
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 bg-white flex items-center justify-center z-50">
+        <div class="flex space-x-2">
+            <div class="w-4 h-4 rounded-full bg-[#25A4AD] animate-dotBounce delay-0"></div>
+            <div class="w-4 h-4 rounded-full bg-[#25A4AD] animate-dotBounce delay-200"></div>
+            <div class="w-4 h-4 rounded-full bg-[#25A4AD] animate-dotBounce delay-400"></div>
+            <div class="w-4 h-4 rounded-full bg-[#25A4AD] animate-dotBounce delay-600"></div>
+            <div class="w-4 h-4 rounded-full bg-[#25A4AD] animate-dotBounce delay-800"></div>
+        </div>
+    </div><br />
+    <!--  -->
+    <section class="relative bg-[#1A1A1A] text-white pt-40 pb-20 overflow-hidden">
+
+        <!-- Four corner gradient shapes -->
+
+        <!-- Top Left -->
+        <div class="absolute top-0 left-0 w-[60vw] h-[60vw] bg-[#2A2A2A] rotate-45 opacity-40"></div>
+
+        <!-- Top Right -->
+        <div class="absolute top-0 right-0 w-[60vw] h-[60vw] bg-[#2A2A2A] rotate-45 opacity-40"></div>
+
+        <!-- Bottom Left -->
+        <div class="absolute bottom-0 left-0 w-[60vw] h-[60vw] bg-[#2A2A2A] rotate-45 opacity-40"></div>
+
+        <!-- Bottom Right -->
+        <div class="absolute bottom-0 right-0 w-[60vw] h-[60vw] bg-[#2A2A2A] rotate-45 opacity-40"></div>
+
+
+        <!-- Center Content -->
+        <div class="relative z-10 text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-semibold leading-snug">
+                People who are <br class="hidden md:block" />
+                ready took these courses!
+            </h2>
+
+            <button class="mt-8 px-8 py-3 border border-gray-400 hover:bg-white hover:text-black transition">
+                Schedule demo
+            </button>
+        </div>
+
+
+        <!-- Footer -->
+        <footer
+            class="relative z-10 max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 mt-20">
+
+            <div>
+                <h3 class="text-2xl font-bold mb-4">Payme</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Crescentwood K12 182 DK <br />
+                    Akinjobs, All Rights Reserved
+                </p>
+            </div>
+
+            <div>
+                <h4 class="font-semibold mb-4">Links</h4>
+                <ul class="space-y-2 text-gray-300">
+                    <li>Owerns</li>
+                    <li>Social Media</li>
+                    <li>Counters</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-semibold mb-4">Company</h4>
+                <ul class="space-y-2 text-gray-300">
+                    <li>Terms & Conditions</li>
+                    <li>Privacy Policy</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-semibold mb-4">Get in touch</h4>
+                <ul class="space-y-2 text-gray-300 text-sm">
+                    <li>Crescentwood K12<br />182 DK Akinjobs</li>
+                    <li>085-123567</li>
+                    <li>info@payme.net</li>
+                </ul>
+            </div>
+
+        </footer>
+
+        <p class="relative z-10 text-center text-gray-500 text-sm mt-14">
+            © 2025 Payme. All rights reserved
+        </p>
+
+    </section>
+
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
